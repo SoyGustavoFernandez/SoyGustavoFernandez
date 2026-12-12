@@ -32,9 +32,8 @@ API REST multi-tenant de facturación electrónica (SEE del Contribuyente) con p
 - **Portal** ([sunat-billing-web](https://github.com/SoyGustavoFernandez/sunat-billing-web)): Angular 22 con dashboard, empresas, comprobantes con visor PDF, bajas y webhooks. Tests con Vitest y E2E con Playwright.
  
 ### Otros proyectos
-- [API Financiero](https://github.com/SoyGustavoFernandez/ApiFinanciero): clientes, cuentas, movimientos y transferencias interbancarias en C# y SQL.
-- [Sistema de Cementerio](https://github.com/SoyGustavoFernandez/Cementerio): búsqueda y gestión de nichos del Cementerio San Miguel Arcángel de Piura.
-- [Agente Viajero](https://github.com/SoyGustavoFernandez/AgenteViajero): solución al problema del agente viajero (ruta más corta).
+- [FinNovaTech](https://github.com/SoyGustavoFernandez/FinNovaTech): microservicios en .NET 8 con Ocelot, Kafka, JWT y transacciones por event sourcing con control de concurrencia.
+- [API Financiero](https://github.com/SoyGustavoFernandez/ApiFinanciero): clientes, cuentas y movimientos con validación de saldo y límite diario de retiro (.NET 7 + EF Core).
  
 ---
  
